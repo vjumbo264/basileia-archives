@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T01:52:46.129Z",
-  "totalEpisodes": 415,
+  "updatedAt": "2026-11-29T01:53:20.308Z",
+  "totalEpisodes": 416,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -852,6 +852,19 @@
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2025/0430-2025-09-04-the-yoke-of-grace-taking-on-the-lord-s-b.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
+    {
+      "id": "0429-524999c9",
+      "number": 429,
+      "title": "The Yoke Of Grace; Taking On The Lord's Burden [A Forensic Exegesis] Part 2 — Alexander ’PAV’ Victor",
+      "date": "2025-09-02",
+      "year": 2025,
+      "durationSeconds": 6240,
+      "bytes": 51558038,
+      "description": "'Come to Me, all you who labor and are heavy laden, and I will give you rest'; this teaching expounds this Scripture and how it interplays with the enormity of the grace of God. For inquires & bookings: Phone: +234 708 881 8864 Email: info@thebasileiacommisssion.org Twitter | Instagram: @WAHthehurch",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2025/0429-2025-09-02-the-yoke-of-grace-taking-on-the-lord-s-b.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/1d65d8319bce903cc70afd5f6b8772b54cc6fa69f781d96cdb3f09e57ac096d4.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/1d65d8319bce903cc70afd5f6b8772b54cc6fa69f781d96cdb3f09e57ac096d4.webp"
     },
     {
       "id": "0428-687d7b06",

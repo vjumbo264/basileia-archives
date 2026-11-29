@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-11-29T01:52:46.122Z",
+  "generatedAt": "2026-11-29T01:53:20.300Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -13094,15 +13094,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/jcg2nrwwum2spmhn/The_Yoke_Of_Grace_Taking_On_The_Lord_s_Burden_A_Forensic_Exegesis_Part_26grc6.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/Yoke_of_Grace_29t5pz.png"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2025",
+        "assetName": "0429-2025-09-02-the-yoke-of-grace-taking-on-the-lord-s-b.m4a",
+        "assetId": 806713301,
+        "bytes": 51558038,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0429 - 2025-09-02 - The Yoke Of Grace; Taking On The Lord's Burden [A Forensic Exegesis] Part 2 — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0429-2025-09-02-the-yoke-of-grace-taking-on-the-lord-s-b.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "1d65d8319bce903cc70afd5f6b8772b54cc6fa69f781d96cdb3f09e57ac096d4",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {
