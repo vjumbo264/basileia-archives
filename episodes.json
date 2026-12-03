@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-03T04:19:40.585Z",
+  "generatedAt": "2026-12-03T05:09:55.488Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -8622,8 +8622,8 @@
         "hasOwn": true
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-281/source.audio\" \"https://mcdn.podbean.com/mf/web/wx635t/Resist_The_Devil_An_Exegesis_Part_49hl6t.mp3\"\ncurl: (28) Operation timed out after 600021 milliseconds with 102678050 out of 126434121 bytes received\ncurl: (28) Operation timed out after 600015 milliseconds with 103857698 out of 126434121 bytes received\ncurl: (28) Operation timed out after 600010 milliseconds with 103153186 out of 126434121 bytes received\ncurl: (28) Operation timed out after 600117 milliseconds with 105659938 out of 126434121 bytes received\ncurl: (28) Operation timed out after 600000 milliseconds with 96239138 out of 126434121 bytes received\n"
     },
     {
       "id": "0282-cd62a1b8",
