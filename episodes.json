@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-03T06:05:28.781Z",
+  "generatedAt": "2026-12-03T06:55:43.404Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -10022,8 +10022,8 @@
         "hasOwn": true
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-327/source.audio\" \"https://mcdn.podbean.com/mf/web/9577dvtar8phnqvk/_KingdomCultured_The_Believer_s_Conduct_Part_32b55tm.mp3\"\ncurl: (28) Operation timed out after 600011 milliseconds with 100515361 out of 273268292 bytes received\ncurl: (28) Operation timed out after 600058 milliseconds with 86965793 out of 273268292 bytes received\ncurl: (28) Operation timed out after 600000 milliseconds with 78380577 out of 273268292 bytes received\ncurl: (28) Operation timed out after 600030 milliseconds with 87309857 out of 273268292 bytes received\ncurl: (28) Operation timed out after 600010 milliseconds with 83934753 out of 273268292 bytes received\n"
     },
     {
       "id": "0328-4762f79a",
