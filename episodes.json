@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-04T20:37:46.251Z",
+  "generatedAt": "2026-12-04T20:38:20.347Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -8278,15 +8278,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/muxece/What_Purpose_Does_The_Law_Serve_Part_139gd5n.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/13.png"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2023",
+        "assetName": "0269-2023-04-13-what-purpose-does-the-law-serve-part-13-.m4a",
+        "assetId": 833867309,
+        "bytes": 50759077,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0269 - 2023-04-13 - What Purpose Does The Law Serve [Part 13] — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0269-2023-04-13-what-purpose-does-the-law-serve-part-13-.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "d5e7222613693a9e8f96136e8427c1639de178d81f16c92ec95409de295a4927",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:37:46.259Z",
-  "totalEpisodes": 418,
+  "updatedAt": "2026-12-04T20:38:20.358Z",
+  "totalEpisodes": 419,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -2477,6 +2477,19 @@
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0271-2023-04-28-scripted-the-god-story-gboyega-adebayo.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/d55e7a4f540eeab031523b7572341b99b2cd3aa2e24da9b457bbef8df0d1d14b.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/d55e7a4f540eeab031523b7572341b99b2cd3aa2e24da9b457bbef8df0d1d14b.webp"
+    },
+    {
+      "id": "0269-b2c94524",
+      "number": 269,
+      "title": "What Purpose Does The Law Serve? [Part 13] — Alexander ’PAV’ Victor",
+      "date": "2023-04-13",
+      "year": 2023,
+      "durationSeconds": 6129,
+      "bytes": 50759077,
+      "description": "Why was the law given? Who gave the law? What was its purpose? What does it mean by ‘Jesus fulfilled the law’? Is it still in force today, binding on believers? What is its place? These questions and more are answered systematically in this mini-series, so strap up and dig in! For inquires & booking",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0269-2023-04-13-what-purpose-does-the-law-serve-part-13-.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/d5e7222613693a9e8f96136e8427c1639de178d81f16c92ec95409de295a4927.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/d5e7222613693a9e8f96136e8427c1639de178d81f16c92ec95409de295a4927.webp"
     },
     {
       "id": "0267-a54972e3",
