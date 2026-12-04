@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:55:34.392Z",
-  "totalEpisodes": 421,
+  "updatedAt": "2026-12-04T20:56:08.033Z",
+  "totalEpisodes": 422,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -1214,6 +1214,19 @@
       "bytes": 43438486,
       "description": "We are called into a Kingdom. It has a particular government, a particular doctrine, and a particular culture. To be a believer is to be bound by the conduct & culture of the Kingdom into which we have been translated. There are eternal rewards for works done in this life, and this hard-hitting seri",
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2025/0395-2025-03-03-kingdomcultured-matters-of-the-heart-the.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
+    {
+      "id": "0394-56af9751",
+      "number": 394,
+      "title": "#KingdomCultured: Matters of The Heart (The Believer's Posture) Part 2 — Alexander ’PAV’ Victor",
+      "date": "2025-02-27",
+      "year": 2025,
+      "durationSeconds": 6209,
+      "bytes": 51268178,
+      "description": "We are called into a Kingdom. It has a particular government, a particular doctrine, and a particular culture. To be a believer is to be bound by the conduct & culture of the Kingdom into which we have been translated. There are eternal rewards for works done in this life, and this hard-hitting seri",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2025/0394-2025-02-27-kingdomcultured-matters-of-the-heart-the.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
     },
