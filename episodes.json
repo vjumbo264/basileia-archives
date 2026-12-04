@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-04T20:56:08.026Z",
+  "generatedAt": "2026-12-04T20:56:42.128Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -12174,15 +12174,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/q4a4ed3kqqxxx6wa/_KingdomCultured_Matters_of_The_Heart_The_Believer_s_Posture_Part_48zk0g.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2025",
+        "assetName": "0397-2025-03-05-kingdomcultured-matters-of-the-heart-the.m4a",
+        "assetId": 833930815,
+        "bytes": 55216526,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0397 - 2025-03-05 - #KingdomCultured Matters of The Heart (The Believer's Posture) Part 4 — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0397-2025-03-05-kingdomcultured-matters-of-the-heart-the.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {
