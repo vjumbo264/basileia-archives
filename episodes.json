@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-04T20:14:23.405Z",
+  "generatedAt": "2026-12-04T20:14:57.138Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -4190,15 +4190,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/qrswq3/The_CHRiSt-Conscious_Believer_Part_265yrcd.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/CCB_26_1.png"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2020",
+        "assetName": "0133-2020-10-01-the-christ-conscious-believer-part-26-pa.m4a",
+        "assetId": 833788772,
+        "bytes": 47923475,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0133 - 2020-10-01 - The CHRiSt-Conscious Believer [Part 26] — PAV.m4a",
       "suggestedAssetName": "0133-2020-10-01-the-christ-conscious-believer-part-26-pa.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "b0aed5a0184504c577873e83f49972535487fd903c15d7c2960ce76ddab8fb37",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {

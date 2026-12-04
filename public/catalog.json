@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:14:23.411Z",
-  "totalEpisodes": 416,
+  "updatedAt": "2026-12-04T20:14:57.145Z",
+  "totalEpisodes": 417,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -3790,6 +3790,19 @@
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2020/0134-2020-10-16-the-christ-conscious-believer-part-27-pa.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/9408dc1aba565af62cb8fa02a23e17bf690364815da387371c9c878e89c24c05.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/9408dc1aba565af62cb8fa02a23e17bf690364815da387371c9c878e89c24c05.webp"
+    },
+    {
+      "id": "0133-3283305b",
+      "number": 133,
+      "title": "The CHRiSt-Conscious Believer [Part 26] — PAV",
+      "date": "2020-10-01",
+      "year": 2020,
+      "durationSeconds": 5791,
+      "bytes": 47923475,
+      "description": "This teaching series helps you understand the very practicalities of being a believer who is FULLY conscious of CHRiSt as is at work in you! For inquires & bookings: Phone: +234 708 881 8864 Email: thebasileiacommisssion@gmail.com Twitter | Instagram: @WAHTheChurch Facebook: @TheBasileiaCommission |",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2020/0133-2020-10-01-the-christ-conscious-believer-part-26-pa.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/b0aed5a0184504c577873e83f49972535487fd903c15d7c2960ce76ddab8fb37.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/b0aed5a0184504c577873e83f49972535487fd903c15d7c2960ce76ddab8fb37.webp"
     },
     {
       "id": "0132-09b315ca",
