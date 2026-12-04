@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-04T20:44:28.479Z",
+  "generatedAt": "2026-12-04T20:45:02.678Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -9590,15 +9590,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/7qkhzf/_KingdomCultured_The_Believer_s_Conduct_Part_19bqm7w.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/The_Believer_s_Conduct_Part_199wekh.jpg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2023",
+        "assetName": "0312-2023-12-01-kingdom-cultured-the-believer-s-conduct-.m4a",
+        "assetId": 833889928,
+        "bytes": 55939788,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0312 - 2023-12-01 - Kingdom Cultured The Believer’s Conduct [Part 19] — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0312-2023-12-01-kingdom-cultured-the-believer-s-conduct-.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "da7c78ad8c2d5b74ac3ef550eebbc9b642b12753e71e1456be95d21a069cc3e3",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {

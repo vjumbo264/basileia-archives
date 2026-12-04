@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:44:28.486Z",
-  "totalEpisodes": 419,
+  "updatedAt": "2026-12-04T20:45:02.685Z",
+  "totalEpisodes": 420,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -2035,6 +2035,19 @@
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0313-2023-12-06-the-believer-s-faith-narrative-encore-se.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/46283bb0508412b05cccc54cafe71a1f777670c0c7be378c1b75e0d11850c228.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/46283bb0508412b05cccc54cafe71a1f777670c0c7be378c1b75e0d11850c228.webp"
+    },
+    {
+      "id": "0312-2d515140",
+      "number": 312,
+      "title": "Kingdom Cultured: The Believer’s Conduct [Part 19] — Alexander ’PAV’ Victor",
+      "date": "2023-12-01",
+      "year": 2023,
+      "durationSeconds": 6739,
+      "bytes": 55939788,
+      "description": "We are called into a Kingdom. It has a particular government, a particular doctrine, and a particular culture. To be a believer is to be bound by the conduct & culture of the Kingdom into which we have been translated. There are eternal rewards for works done in this life, and this hard-hitting seri",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0312-2023-12-01-kingdom-cultured-the-believer-s-conduct-.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/da7c78ad8c2d5b74ac3ef550eebbc9b642b12753e71e1456be95d21a069cc3e3.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/da7c78ad8c2d5b74ac3ef550eebbc9b642b12753e71e1456be95d21a069cc3e3.webp"
     },
     {
       "id": "0311-1d562cbd",
