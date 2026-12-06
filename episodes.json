@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-06T14:54:49.013Z",
+  "generatedAt": "2026-12-06T15:45:03.967Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -12430,8 +12430,8 @@
         "hasOwn": false
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-405/source.audio\" \"https://mcdn.podbean.com/mf/web/nt2rj8tdy6z6xiux/The_Power_Of_The_Age_To_Come_Part_II_76cta.mp3\"\ncurl: (28) Operation timed out after 600002 milliseconds with 127729186 out of 253575861 bytes received\ncurl: (28) Operation timed out after 600000 milliseconds with 128351778 out of 253575861 bytes received\ncurl: (28) Operation timed out after 600016 milliseconds with 146767394 out of 253575861 bytes received\ncurl: (28) Operation timed out after 600008 milliseconds with 157711906 out of 253575861 bytes received\ncurl: (28) Operation timed out after 600108 milliseconds with 153566754 out of 253575861 bytes received\n"
     },
     {
       "id": "0406-9d2f4497",
