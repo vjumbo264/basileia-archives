@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-06T00:50:13.850Z",
+  "generatedAt": "2026-12-06T01:40:28.295Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -8262,8 +8262,8 @@
         "hasOwn": true
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-268/source.audio\" \"https://mcdn.podbean.com/mf/web/xu9qns/What_Purpose_Does_The_Law_Serve_Part_129oq1s.mp3\"\ncurl: (28) Operation timed out after 600014 milliseconds with 107494946 out of 202026008 bytes received\ncurl: (28) Operation timed out after 600005 milliseconds with 117538338 out of 202026008 bytes received\ncurl: (28) Operation timed out after 600028 milliseconds with 146570786 out of 202026008 bytes received\ncurl: (28) Operation timed out after 600021 milliseconds with 141082146 out of 202026008 bytes received\ncurl: (28) Operation timed out after 600050 milliseconds with 125025826 out of 202026008 bytes received\n"
     },
     {
       "id": "0269-b2c94524",
