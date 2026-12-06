@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-05T23:55:38.461Z",
+  "generatedAt": "2026-12-06T00:45:53.026Z",
   "totalEpisodes": 514,
   "episodes": [
     {
@@ -7798,8 +7798,8 @@
         "hasOwn": true
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-252/source.audio\" \"https://mcdn.podbean.com/mf/web/sibtvr/More_Lessons_from_John_4_-_In_Spirit_In_Trutha1xk5.mp3\"\ncurl: (28) Operation timed out after 600004 milliseconds with 113983010 out of 226463168 bytes received\ncurl: (28) Operation timed out after 600042 milliseconds with 105627170 out of 226463168 bytes received\ncurl: (28) Operation timed out after 600007 milliseconds with 96730658 out of 226463168 bytes received\ncurl: (28) Operation timed out after 600054 milliseconds with 103841314 out of 226463168 bytes received\ncurl: (28) Operation timed out after 600029 milliseconds with 97091106 out of 226463168 bytes received\n"
     },
     {
       "id": "0253-027cd0ad",
