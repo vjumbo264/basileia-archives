@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T23:02:41.620Z",
-  "totalEpisodes": 426,
+  "updatedAt": "2026-12-07T23:03:12.372Z",
+  "totalEpisodes": 427,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -8,6 +8,19 @@
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
   "episodes": [
+    {
+      "id": "0517-3b2c13e7",
+      "number": 517,
+      "title": "Walking In Dominion — Wisdom Eke",
+      "date": "2026-12-07",
+      "year": 2026,
+      "durationSeconds": 3995,
+      "bytes": 33136541,
+      "description": "For inquires & bookings: Phone: +234 708 881 8864 Email: info@thebasileiacommisssion.org Twitter | Instagram: @WAHthehurch Facebook: @TheBasileiaCommission | @WAHthechurch",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2026/0517-2026-12-07-walking-in-dominion-wisdom-eke.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
     {
       "id": "0516-c564c64d",
       "number": 516,
