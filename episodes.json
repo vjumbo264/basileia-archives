@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-07T00:21:47.194Z",
+  "generatedAt": "2026-12-07T00:22:21.882Z",
   "totalEpisodes": 516,
   "episodes": [
     {
@@ -15742,15 +15742,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/g46n3dpakrkwyrvn/For_This_Cause_The_Happily_Ever_After_Of_God9nzbn.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2026",
+        "assetName": "0515-2026-12-06-for-this-cause-the-happily-ever-after-of.m4a",
+        "assetId": 843167218,
+        "bytes": 32012587,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0515 - 2026-12-06 - For This Cause; The Happily Ever After Of God — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0515-2026-12-06-for-this-cause-the-happily-ever-after-of.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {

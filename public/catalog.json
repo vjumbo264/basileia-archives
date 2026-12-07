@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T00:21:47.203Z",
-  "totalEpisodes": 423,
+  "updatedAt": "2026-12-07T00:22:21.892Z",
+  "totalEpisodes": 424,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -8,6 +8,19 @@
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
   "episodes": [
+    {
+      "id": "0515-2b4e0282",
+      "number": 515,
+      "title": "For This Cause; The Happily Ever After Of God — Alexander ’PAV’ Victor",
+      "date": "2026-12-06",
+      "year": 2026,
+      "durationSeconds": 3870,
+      "bytes": 32012587,
+      "description": "For inquires & bookings: Phone: +234 708 881 8864 Email: info@thebasileiacommisssion.org Twitter | Instagram: @WAHthehurch Facebook: @TheBasileiaCommission | @WAHthechurch",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2026/0515-2026-12-06-for-this-cause-the-happily-ever-after-of.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
     {
       "id": "0513-e6775424",
       "number": 513,
