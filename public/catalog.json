@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T10:20:35.625Z",
-  "totalEpisodes": 427,
+  "updatedAt": "2026-12-08T10:21:03.851Z",
+  "totalEpisodes": 428,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -8,6 +8,19 @@
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
   "episodes": [
+    {
+      "id": "0518-1fc5bfc9",
+      "number": 518,
+      "title": "Walking In Dominion; The Unchanging Variable — Minika Efa",
+      "date": "2026-12-08",
+      "year": 2026,
+      "durationSeconds": 2752,
+      "bytes": 22725759,
+      "description": "In the disobedience of Adam, man's position and earthly state was tampered with. However, the dominion man was given was never withdrawn. In this teaching PAV makes a compelling case for the believer's dominion from the Redemption Narrative. For inquires & bookings: Phone: +234 708 881 8864 Email: i",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2026/0518-2026-12-08-walking-in-dominion-the-unchanging-varia.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
     {
       "id": "0517-3b2c13e7",
       "number": 517,

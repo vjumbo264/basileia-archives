@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-08T10:20:35.616Z",
+  "generatedAt": "2026-12-08T10:21:03.842Z",
   "totalEpisodes": 518,
   "episodes": [
     {
@@ -15846,15 +15846,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/ppmdq58saxh8sjya/Walking_In_Dominion_The_Unchanging_Variable_-_Pastor_Minika_Efa62xee.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2026",
+        "assetName": "0518-2026-12-08-walking-in-dominion-the-unchanging-varia.m4a",
+        "assetId": 849909973,
+        "bytes": 22725759,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0518 - 2026-12-08 - Walking In Dominion; The Unchanging Variable — Minika Efa.m4a",
       "suggestedAssetName": "0518-2026-12-08-walking-in-dominion-the-unchanging-varia.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     }
   ]
