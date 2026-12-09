@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-09T06:41:26.299Z",
+  "generatedAt": "2026-12-09T06:41:43.148Z",
   "totalEpisodes": 518,
   "episodes": [
     {
@@ -7886,8 +7886,8 @@
         "hasOwn": true
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 60 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-255/source_cover.img\" \"https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/Final_Verdict_Not_Guilty_bag9m.png\"\ncurl: (6) Could not resolve host: pbcdn1.podbean.com\ncurl: (6) Could not resolve host: pbcdn1.podbean.com\ncurl: (6) Could not resolve host: pbcdn1.podbean.com\ncurl: (6) Could not resolve host: pbcdn1.podbean.com\ncurl: (6) Could not resolve host: pbcdn1.podbean.com\n"
     },
     {
       "id": "0256-e8e43753",
