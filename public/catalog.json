@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T12:26:51.367Z",
-  "totalEpisodes": 429,
+  "updatedAt": "2026-12-10T12:27:15.596Z",
+  "totalEpisodes": 430,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -8,6 +8,19 @@
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
   "episodes": [
+    {
+      "id": "0519-42a84f56",
+      "number": 519,
+      "title": "Walking In Dominion; Who Do You See — Caleb Ezak",
+      "date": "2026-12-10",
+      "year": 2026,
+      "durationSeconds": 3074,
+      "bytes": 25394136,
+      "description": "In the disobedience of Adam, man's position and earthly state was tampered with. However, the dominion man was given was never withdrawn. This teaching makes a compelling case for the believer's dominion from the Redemption Narrative. For inquires & bookings: Phone: +234 708 881 8864 Email: info@the",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2026/0519-2026-12-10-walking-in-dominion-who-do-you-see-caleb.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
     {
       "id": "0518-1fc5bfc9",
       "number": 518,

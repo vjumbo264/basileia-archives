@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-10T12:26:51.360Z",
+  "generatedAt": "2026-12-10T12:27:15.585Z",
   "totalEpisodes": 519,
   "episodes": [
     {
@@ -15886,15 +15886,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/vj4hmntyni745m92/Walking_In_Dominion_Who_Do_You_See_-_Pastor_Caleb_Ezak9lolk.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2026",
+        "assetName": "0519-2026-12-10-walking-in-dominion-who-do-you-see-caleb.m4a",
+        "assetId": 860282980,
+        "bytes": 25394136,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0519 - 2026-12-10 - Walking In Dominion; Who Do You See — Caleb Ezak.m4a",
       "suggestedAssetName": "0519-2026-12-10-walking-in-dominion-who-do-you-see-caleb.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     }
   ]
