@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T01:18:10.734Z",
-  "totalEpisodes": 428,
+  "updatedAt": "2026-12-10T01:18:54.058Z",
+  "totalEpisodes": 429,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -2490,6 +2490,19 @@
       "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0280-2023-06-20-resist-the-devil-an-exegesis-part-3-alex.m4a",
       "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/efb3d3ebd5d2ed4869c26ac771f5cb22fc74557719534a25b7b693e6f8876813.webp",
       "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/efb3d3ebd5d2ed4869c26ac771f5cb22fc74557719534a25b7b693e6f8876813.webp"
+    },
+    {
+      "id": "0279-7f3c9fca",
+      "number": 279,
+      "title": "Resist The Devil (An Exegesis) [Part 2] — Alexander ’PAV’ Victor",
+      "date": "2023-06-16",
+      "year": 2023,
+      "durationSeconds": 7370,
+      "bytes": 60949661,
+      "description": "This thorough teaching will challenge and reset everything you thought you knew about satan! By carefully considering the scriptures apart from all the prevailing and widely-accepted dogmatic, religious and mythical biases, this is a study and teaching that unmasks and properly defines satan: his pe",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2023/0279-2023-06-16-resist-the-devil-an-exegesis-part-2-alex.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/6380544cd8d7176284c96905344fa0981b96cf7df99afaef8386aec275a89a9f.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/6380544cd8d7176284c96905344fa0981b96cf7df99afaef8386aec275a89a9f.webp"
     },
     {
       "id": "0277-29944674",

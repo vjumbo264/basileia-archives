@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-10T01:18:10.728Z",
+  "generatedAt": "2026-12-10T01:18:54.051Z",
   "totalEpisodes": 518,
   "episodes": [
     {
@@ -8590,15 +8590,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/ehrq9v/Resist_The_Devil_An_Exegesis_Part_2825qa.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/2.png"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2023",
+        "assetName": "0279-2023-06-16-resist-the-devil-an-exegesis-part-2-alex.m4a",
+        "assetId": 858083531,
+        "bytes": 60949661,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0279 - 2023-06-16 - Resist The Devil (An Exegesis) [Part 2] — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0279-2023-06-16-resist-the-devil-an-exegesis-part-2-alex.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "6380544cd8d7176284c96905344fa0981b96cf7df99afaef8386aec275a89a9f",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {
