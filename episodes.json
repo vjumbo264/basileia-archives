@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-16T00:21:54.529Z",
+  "generatedAt": "2026-12-16T00:22:28.955Z",
   "totalEpisodes": 519,
   "episodes": [
     {
@@ -5862,15 +5862,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/6tss5u/Grace_Consciousness_Part_17cnud.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/ep-logo/pbblog3852959/IMG-20211016-WA0007.jpg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2021",
+        "assetName": "0187-2021-10-14-grace-consciousness-part-1-alexander-pav.m4a",
+        "assetId": 887841888,
+        "bytes": 49591623,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0187 - 2021-10-14 - Grace Consciousness [Part 1] — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0187-2021-10-14-grace-consciousness-part-1-alexander-pav.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "2798382d58b85cd472bc794ef7ac26ccd244c5648d978d49ca0848e2d92ad8ed",
         "hasOwn": true
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {
