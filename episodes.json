@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-22T13:39:53.947Z",
+  "generatedAt": "2026-12-22T13:40:11.182Z",
   "totalEpisodes": 521,
   "episodes": [
     {
@@ -15950,15 +15950,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/uxyqdiycas2qim7i/Travel_Responsibly6g2vi.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2026",
+        "assetName": "0521-2026-12-22-travel-responsibly-alexander-pav-victor.m4a",
+        "assetId": 921839375,
+        "bytes": 13212159,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0521 - 2026-12-22 - Travel Responsibly — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0521-2026-12-22-travel-responsibly-alexander-pav-victor.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     }
   ]

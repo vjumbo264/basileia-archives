@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T13:39:53.959Z",
-  "totalEpisodes": 431,
+  "updatedAt": "2026-12-22T13:40:11.194Z",
+  "totalEpisodes": 432,
   "show": {
     "title": "Basileia Archives",
     "subtitle": "Messages by Pastor Alexander Victor",
@@ -8,6 +8,19 @@
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
   "episodes": [
+    {
+      "id": "0521-f9ebd1e2",
+      "number": 521,
+      "title": "Travel Responsibly — Alexander ’PAV’ Victor",
+      "date": "2026-12-22",
+      "year": 2026,
+      "durationSeconds": 1600,
+      "bytes": 13212159,
+      "description": "For inquires & bookings: Phone: +234 708 881 8864 Email: info@thebasileiacommisssion.org Twitter | Instagram: @WAHthehurch Facebook: @TheBasileiaCommission | @WAHthechurch",
+      "audioUrl": "https://github.com/vjumbo264/basileia-archives/releases/download/audio-2026/0521-2026-12-22-travel-responsibly-alexander-pav-victor.m4a",
+      "coverThumbUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/thumb/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp",
+      "coverLargeUrl": "https://raw.githubusercontent.com/vjumbo264/basileia-archives/main/assets/covers/large/09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798.webp"
+    },
     {
       "id": "0519-42a84f56",
       "number": 519,
