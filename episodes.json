@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-23T17:07:11.544Z",
+  "generatedAt": "2026-12-23T17:57:26.258Z",
   "totalEpisodes": 521,
   "episodes": [
     {
@@ -14006,8 +14006,8 @@
         "hasOwn": false
       },
       "status": "pending",
-      "attempts": 0,
-      "lastError": null
+      "attempts": 1,
+      "lastError": "Command failed: curl -s -S -L --retry 4 --retry-delay 3 --retry-connrefused --max-time 600 -A \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36\" -o \"/home/runner/work/basileia-archives/basileia-archives/work/ep-458/source.audio\" \"https://mcdn.podbean.com/mf/web/5idbnkbhpuz8ywr6/Church_Consciousness_20_The_Value_System_Of_The_Church_Part_VIII_Alexander_PAV_Victor9ns5b.mp3\"\ncurl: (28) Operation timed out after 600021 milliseconds with 68271649 out of 268889886 bytes received\ncurl: (28) Operation timed out after 600053 milliseconds with 72547873 out of 268889886 bytes received\ncurl: (28) Operation timed out after 600047 milliseconds with 72515105 out of 268889886 bytes received\ncurl: (28) Operation timed out after 600023 milliseconds with 71597601 out of 268889886 bytes received\ncurl: (28) Operation timed out after 600021 milliseconds with 77200929 out of 268889886 bytes received\n"
     },
     {
       "id": "0459-d86a9823",
