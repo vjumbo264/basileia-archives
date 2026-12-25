@@ -6,7 +6,7 @@
     "description": "Podcast for ‘The Truth Simply Put‘, our broadcast & teaching series as taught primarily by Pastor Alexander Victor, UnderShepherd of Word-Abiding House & Visionary of The Basileia Commission.",
     "artwork": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
   },
-  "generatedAt": "2026-12-25T18:32:37.596Z",
+  "generatedAt": "2026-12-25T18:33:12.019Z",
   "totalEpisodes": 521,
   "episodes": [
     {
@@ -12926,15 +12926,23 @@
         "enclosureUrl": "https://mcdn.podbean.com/mf/web/e9ha2dubqcfg73xa/The_REALTIME_Workings_Of_God_s_Grace8s4jt.mp3",
         "imageUrl": "https://pbcdn1.podbean.com/imglogo/image-logo/3852959/TSP_DPjpg_4mnkqa.jpeg"
       },
-      "audio": null,
+      "audio": {
+        "releaseTag": "audio-2025",
+        "assetName": "0421-2025-07-22-the-realtime-workings-of-god-s-grace-ale.m4a",
+        "assetId": 942126782,
+        "bytes": 51788968,
+        "codec": "aac",
+        "channels": 1,
+        "bitrateKbps": 64
+      },
       "friendlyDownloadName": "0421 - 2025-07-22 - The REALTIME Workings Of God's Grace — Alexander ’PAV’ Victor.m4a",
       "suggestedAssetName": "0421-2025-07-22-the-realtime-workings-of-god-s-grace-ale.m4a",
       "cover": {
-        "sha256": null,
+        "sha256": "09e58162cf1054bf92c661bb126d5f8954a81804e806933941ae53fa40bd3798",
         "hasOwn": false
       },
-      "status": "pending",
-      "attempts": 0,
+      "status": "done",
+      "attempts": 1,
       "lastError": null
     },
     {
